@@ -1,0 +1,13 @@
+classes/
+dexout/
+*.apk
+!dist/*.apk
+unsigned.apk
+withdex.apk
+aligned.apk
+classlist.txt
+ks.jks
+api-82.jar
+
+*.idsig
+dist/
